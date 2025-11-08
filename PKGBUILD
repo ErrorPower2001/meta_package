@@ -1,0 +1,9 @@
+pkgname=
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    ''
+)
