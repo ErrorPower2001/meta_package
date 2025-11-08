@@ -1,0 +1,11 @@
+pkgname=wechat-libs
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'libappindicator-gtk3'
+    'libayatana-appindicator'
+    'libkeybinder3'
+)

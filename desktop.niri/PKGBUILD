@@ -1,0 +1,17 @@
+pkgname=0001.desktop.niri
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'niri' 'fuzzel' 'mako'
+
+    'waybar'
+
+    # Xwayland Support
+    'xwayland-satellite'
+
+    # Wallpaper
+    'swww'
+)

@@ -1,0 +1,10 @@
+pkgname=0001.desktop.minignome
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'gnome-shell' 'gnome-control-center' 'gnome-backgrounds'
+    'gnome-browser-connector'
+)

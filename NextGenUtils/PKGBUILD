@@ -1,0 +1,19 @@
+pkgname=0001.next-gen-utils
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'bat'
+    'bottom'
+    'duf'
+    'dust'
+    'fd'
+    'fzf'
+    'gdu'
+    'lsd'
+    'procs'
+    'ripgrep'
+    'yazi'
+)

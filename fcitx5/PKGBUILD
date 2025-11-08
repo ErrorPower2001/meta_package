@@ -1,0 +1,13 @@
+pkgname=0001.fcitx5
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'fcitx5'
+    'fcitx5-configtool'
+    'fcitx5-gtk'
+    'fcitx5-qt'
+    'fcitx5-rime'
+)

@@ -1,0 +1,21 @@
+pkgname=0001.fonts
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'noto-fonts' 'noto-fonts-cjk' 'noto-fonts-emoji'
+
+    'ttf-lxgw-wenkai' 'ttf-lxgw-wenkai-mono'
+
+    'ttf-maplemono-nf-cn'
+
+    'cozette-otb'
+    'psf-cozette'
+
+    'otf-unifont'
+    'psf-unifont'
+
+    'terminus-font'
+)

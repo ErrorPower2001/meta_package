@@ -1,0 +1,15 @@
+pkgname=0001.system-audio
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'pipewire' 'pipewire-alsa' 'pipewire-audio' 'pipewire-jack' 'pipewire-pulse'
+
+    # ALSA
+    'alsa-utils'
+
+    # Pulse
+    'pavucontrol'
+)

@@ -1,0 +1,24 @@
+pkgname=0001.desktop.bspwm
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    # X window system
+    'xorg-server'
+
+    # bspwm desktop base
+    'bspwm' 'sxhkd' 'feh' 'light-git' 'ly' 'picom' 'polybar' 'rofi'
+    # polybar
+    'acpi'
+
+    # tools
+    'kitty' 'mpv'
+
+    # X window system utils
+    'arandr' 'xorg-xdpyinfo' 'xorg-xinit' 'xsettingsd'
+
+    # Clipboard
+    'xclip'
+)

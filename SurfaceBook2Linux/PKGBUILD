@@ -1,0 +1,15 @@
+pkgname=0001.surface-book-2-linux-kernel
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    # kernel
+    'linux' 'linux-headers'
+    # linux-surface
+    'linux-surface' 'linux-surface-headers' 'iptsd'
+
+    # firmware
+    'linux-firmware' 'linux-firmware-marvell'
+)

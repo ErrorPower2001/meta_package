@@ -1,0 +1,13 @@
+pkgname=0001.secureboot
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'preloader-signed' 'shim-signed'
+
+    'mokutil'
+
+    'sbsigntools' 'openssl'
+)

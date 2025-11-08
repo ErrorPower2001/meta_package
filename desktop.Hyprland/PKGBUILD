@@ -1,0 +1,11 @@
+pkgname=0001.desktop.hyprland
+pkgver=0
+pkgrel=0
+pkgdesc=""
+arch=("any")
+license=('unknown')
+depends=(
+    'hyprland' 'waybar'
+
+    'wl-clipboard' 'cliphist'
+)
