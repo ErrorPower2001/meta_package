@@ -14,4 +14,7 @@ depends=(
 
     # Wallpaper
     'swww'
+
+    # Clipboard
+    'wl-clipboard' 'cliphist'
 )
